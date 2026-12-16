@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+config/db.php
+sync_pass.php
+test_case.md
+*.log
